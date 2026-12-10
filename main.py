@@ -15,7 +15,23 @@ LINE = (
 )
 
 
+def validate(line: str) -> None:
+    """Fail hard if the entry line would violate the bounty gate.
+
+    Gate: entry.txt must be 1..160 characters and a single line.
+    A silent invalid entry is worse than a loud crash, so any
+    violation raises instead of writing a bad file.
+    """
+    if not 1 <= len(line) <= 160:
+        raise ValueError(
+            f"entry line is {len(line)} characters, outside the 1..160 gate"
+        )
+    if "\n" in line or "\r" in line:
+        raise ValueError("entry line must be a single line (no newline inside)")
+
+
 def main() -> int:
+    validate(LINE)
     if len(sys.argv) > 1:
         out_dir = sys.argv[1]
     else:
