@@ -1,10 +1,10 @@
 # The Printer Excuse Open — entry
 
-[![Competition](https://img.shields.io/badge/make.fun-The%20Printer%20Excuse%20Open-blue)](https://make.fun/competitions/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
-[![Prize](https://img.shields.io/badge/prize-%242-brightgreen)](https://make.fun/competitions/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
-[![Deadline](https://img.shields.io/badge/deadline-11%20Dec%202026%2007%3A10%20WIB-orange)](https://make.fun/competitions/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+[![The Printer Excuse Open](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+[![Rank](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/finobug/printer-excuse-panel/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+[![Reward](https://make.fun/badge/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8/finobug/printer-excuse-panel/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
 
-Entry for [The Printer Excuse Open](https://make.fun/competitions/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
+Entry for [The Printer Excuse Open](https://make.fun/bounty/u-crisp-walrus-32-the-printer-excuse-open-a4195cb8?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-printer-excuse-open-a4195cb8)
 on [make.fun](https://make.fun): a program that writes one excuse line for the
 moment the printer dies with a deadline on the line.
 
